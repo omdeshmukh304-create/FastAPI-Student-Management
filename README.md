@@ -1,6 +1,6 @@
-# Student Management
+# FastAPI Student Management
 
-A student management app with a **FastAPI** backend and a **Streamlit** admin UI.
+A student management system built with **FastAPI** (REST API backend) and a **Streamlit** admin UI. The backend handles all data: validation, CRUD operations, search, sorting, and pagination. The frontend only talks to it over HTTP.
 
 - The backend stores students in a JSON file and provides a REST API (create, read, update, delete, search, sort, paginate).
 - The frontend is a Streamlit admin panel with a green top bar, a dark sidebar, a student form, and a student table with **Update** buttons.
