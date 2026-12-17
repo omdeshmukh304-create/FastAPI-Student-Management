@@ -1,0 +1,18 @@
+# Streamlit settings for Student Hub.
+# Streamlit reads this file when you run "streamlit run app.py" from the frontend folder.
+
+[theme]
+base = "light"
+primaryColor = "#6366f1"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+# Only the frontend's own port (8501) is opened; the API is on port 8000
+port = 8501
+
+[browser]
+# Don't send usage statistics
+gatherUsageStats = false

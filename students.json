@@ -1,0 +1,44 @@
+{
+    "S001": {
+        "name": "Om Deshmukh",
+        "age": 21,
+        "email": "om@example.com",
+        "course": "Information Technology",
+        "marks": 90,
+        "id": "S001"
+    },
+    "S002": {
+        "name": "Rahul Sharma",
+        "age": 20,
+        "email": "rahul@example.com",
+        "course": "Python",
+        "marks": 85,
+        "id": "S002"
+    },
+    "S003": {
+        "name": "Priya Patil",
+        "age": 21,
+        "email": "priya@example.com",
+        "course": "Data Science",
+        "marks": 92,
+        "id": "S003"
+    },
+    "S004": {
+        "name": "Amit Verma",
+        "age": 22,
+        "email": "amit@example.com",
+        "course": "Artificial Intelligence",
+        "marks": 88,
+        "id": "S004"
+    },
+    "S005": {
+        "name": "Sneha Gupta",
+        "age": 20,
+        "email": "sneha@example.com",
+        "course": "Machine Learning",
+        "marks": 95,
+        "id": "S005"
+    }
+}
+
+
